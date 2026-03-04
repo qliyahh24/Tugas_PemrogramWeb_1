@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Profil Qomari Auliyah</title>
+
+		<style>
+			body {
+				font-family: Arial, sans-serif;
+				background-color: #F4FFFC;
+				color: #1F4B2C;
+				margin: 0;
+			}
+			nav, footer {
+				background-color: #91EAAF;
+				text-align: center;
+				padding: 10px;
+			}
+			h1, h2, h3 {
+				color: #4D7111;
+				text-align: center;
+			}
+			table {
+				width: 100%;
+			}
+			th {
+				background-color: #91EAAF;
+			}
+			button {
+				background-color: #C3E956;
+			}
+		</style>
+	</head>
+
+	<body>
+
+		<nav>
+			<a href="#about">About</a> |
+			<a href="#education">Education</a> |
+			<a href="#message">Message</a>
+		</nav>
+
+		<h1>Personal Profile</h1>
+		<h2>-Qomari Auliyah-</h2>
+
+		<main style="margin: 20px;">
+
+			<section id="about">
+                <br>
+				<h2 style="text-align: left;">About Me</h2>
+
+				<img src="profile.jpeg" alt="Foto Qomari Auliyah" width="200">
+
+				<p style="text-align: justify;">
+					Halooo! Kenalin aku <i>Qomari Auliyah</i> yang biasa disapa <b>liya</b> atau <b>qoma</b>. 
+					Sebenarnya nama panggilanku cukup banyak, tapi selagi gak dipanggil <s>qomar</s> 
+					atau <s>ari</s> yah berarti aman aja. Aku dari Kota Bima dan sekarang lagi menempuh pendidikan di Universitas Mataram 
+					di program studi Teknik Informatika semester 4. Alasan masuk informatika karena 
+					ngerasa <mark style="background-color: aquamarine;">bodoh</mark> sama teknologi, 
+					makanya aku mutusin buat masuk infor. Alasan lain karena aku juga punya sedikit 
+					minat di matematika juga. Apalagi kalau berkaitan sama faktorisasi kayak x<sup>2</sup> dan seperkkawannya.
+				</p>
+			</section>
+
+			<section id="education">
+				<h2>Riwayat Pendidikan</h2>
+
+				<table border="1">
+					<caption>Data Pendidikan</caption>
+
+					<thead>
+						<tr>
+							<th>Tahun</th>
+							<th>Institusi</th>
+							<th>Jurusan</th>
+						</tr>
+					</thead>
+
+					<tbody>
+						<tr>
+							<td>2024 - Sekarang</td>
+							<td>Universitas Mataram</td>
+							<td>Teknik Informatika</td>
+						</tr>
+						<tr>
+							<td>2021 - 2024</td>
+							<td>MAN</td>
+							<td>IPA</td>
+						</tr>
+						<tr>
+							<td>2018 - 2021</td>
+							<td>MTsN</td>
+							<td>Bilingual</td>
+						</tr>
+					</tbody>
+
+					<tfoot>
+						<tr>
+							<td colspan="3">Total Pendidikan: 3</td>
+						</tr>
+					</tfoot>
+				</table>
+			</section>
+
+			<section id="message">
+				<h2>Kirim Pesanmu Untuk Akuu</h2>
+
+				<form>
+					<fieldset>
+						<legend>Data Pribadi</legend>
+
+						<label>Nama Lengkap:</label><br>
+						<input type="text" required><br>
+
+						<label>Email:</label><br>
+						<input type="email" required><br>
+
+						<label>Password:</label><br>
+						<input type="password" minlength="8"><br>
+
+						<label>Tanggal Lahir:</label><br>
+						<input type="date">
+					</fieldset>
+
+					<br>
+
+					<button type="submit">Kirim</button>
+					<button type="reset">Reset</button>
+				</form>
+			</section>
+
+			<br>
+
+			<fieldset>
+				<legend>Informasi Tambahan</legend>
+
+				Jenis Kelamin:
+				<input type="radio" id="laki" name="jk" value="L">
+				<label for="laki">Laki-laki</label>
+
+				<input type="radio" id="perempuan" name="jk" value="P">
+				<label for="perempuan">Perempuan</label>
+				<br><br>
+
+				Hobi:
+				<input type="checkbox" id="coding" name="hobi" value="coding">
+				<label for="coding">Coding</label>
+
+				<input type="checkbox" id="reading" name="hobi" value="reading">
+				<label for="reading">Reading</label>
+				<br><br>
+
+				<label for="foto">Upload Foto:</label>
+				<input type="file" id="foto" name="foto">
+				<br><br>
+
+				<label for="pesan">Pesan:</label><br>
+				<textarea id="pesan" name="pesan" rows="4" cols="40">happy juseyo liyaa,
+				</textarea>
+			</fieldset>
+
+			<br>
+
+			<button type="submit">Kirim</button>
+			<button type="reset">Reset</button>
+
+			<aside>
+				<h3>Informasi Tambahan</h3>
+				<p style="text-align: center;">Website ini dibuat untuk tugas pemrograman web kelas c</p>
+			</aside>
+
+		</main>
+
+		<footer>
+			<p>@2026 liyaa. All rights reserved</p>
+		</footer>
+
+	</body>
+</html>
